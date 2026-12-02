@@ -1,0 +1,462 @@
+* {
+    box-sizing: border-box;
+}
+
+
+/* FUENTES */
+
+@font-face {
+    font-family: 'Zilla';
+    src: url('fuentes/Zilla-Slab-Regular.ttf');
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Zilla';
+    src: url('fuentes/Zilla-Slab-Bold.ttf');
+    font-style: normal;
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: opensans;
+    src: url(fonts/opensans_extrabold.ttf);
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: opensans;
+    src: url(fonts/opensans_light.ttf);
+    font-style: normal;
+    font-weight: 300;
+}
+
+
+/* CUERPO DE LA PÁGINA */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+
+/* HEADER STICKY */
+
+header {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    background: transparent;
+    padding: 30px 15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: .50s ease all;
+}
+
+header.sticky {
+    padding: 8px 15%;
+    backdrop-filter: blur(35px);
+}
+
+
+/* BARRA DE NAVEGACIÓN */
+
+nav {
+    background-color: rgba(0, 0, 0, 0.6); /* Fondo negro semitransparente (puedes cambiar 0.6 por el valor que prefieras) */
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #B8860B;
+}
+
+
+/* LOGO */
+
+.logo {
+    color: #B8860B;
+    font-family: Arial, sans-serif;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 200px;
+    height: 100px;
+    object-fit: contain;
+    filter: drop-shadow(0px 0px 8px #B8860B);
+    transition: 0.5s ease all;
+}
+
+.logo img:hover {
+    filter: drop-shadow(0px 0px 15px #D4AF37);
+    transform: scale(1.05) rotate(3deg);
+}
+
+
+/* MENÚ */
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu2 {
+    display: flex;
+    align-items: center;
+}
+
+#menu-icon {
+    font-size: 30px;
+    color: skyblue;
+    cursor: pointer;
+    display: none;
+    z-index: 1001;
+}
+
+.menu a {
+    color: #B8860B;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #D4AF37;
+    border-bottom: 2px solid #D4AF37;
+    border-top: 2px solid #D4AF37;
+}
+
+
+/* SECCIONES */
+
+section {
+    width: 100%;
+    padding: 70px 5% 60px;
+}
+
+
+/* SECCIÓN PRINCIPAL */
+
+.hero {
+    height: 175vh;
+    background: linear-gradient(
+        to left,
+        rgba(233, 37, 53, 0.7),
+        rgba(7, 214, 193, 0.7),
+        rgba(133, 14, 237, 0.7)
+    ),
+    url(img/tacos.png.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+
+/* TEXTO PRINCIPAL */
+
+.hero-text h1 {
+    font-family: opensans;
+    font-weight: bold;
+    font-size: 5rem;
+}
+
+.hero-text p {
+    font-family: opensans;
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.hero-text h5 {
+    font-family: opensans;
+    font-weight: 300;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+
+/* BOTONES */
+
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: rgb(6, 232, 96);
+    color: aliceblue;
+    border: 2px solid transparent;
+    font-size: 15px;
+    transition: 0.50s ease all;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: transparent;
+    color: rgb(85, 250, 3);
+    border: 2px solid rgb(85, 250, 3);
+    transform: translateX(10px);
+}
+
+
+/* CUATRO COLUMNAS */
+
+.col-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    align-items: center;
+    text-align: center;
+}
+
+
+/* CONTENEDOR DE LAS IMÁGENES */
+
+.row-img {
+    width: 170px;
+    height: 170px;
+    overflow: hidden;
+    margin: 0 auto;
+    border-radius: 50%;
+    cursor: pointer;
+    border: 5px solid #0bed7c;
+}
+
+
+/* IMÁGENES DE LAS CUATRO COLUMNAS */
+
+.row-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.7s ease all;
+}
+
+.col-row:nth-child(1) img {
+    filter: sepia(100%);
+}
+
+.col-row:nth-child(2) img {
+    filter: grayscale(100%);
+}
+
+.col-row:nth-child(3) img {
+    filter: brightness(150%);
+}
+
+.col-row:nth-child(4) img {
+    filter: contrast(200%);
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.row-img img:hover {
+    filter: none;
+    transform: scale(1.2);
+}
+
+
+/* TEXTO DE LAS COLUMNAS */
+
+.col-content h4 {
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.col-content h4:hover {
+    color: chartreuse;
+    transition: .50s ease all;
+}
+
+
+/* SECCIÓN AVISO */
+
+.aviso {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 9rem;
+}
+
+
+/* IMAGEN DEL AVISO */
+
+.aviso-img {
+    overflow: hidden;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.aviso-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    transition: 0.7s ease all;
+    filter: blur(5px);
+}
+
+.aviso-img img:hover {
+    filter: blur(0);
+    transform: scale(1.1);
+}
+
+
+/* TEXTO DEL AVISO */
+
+.aviso-text h5 {
+    font-size: 22px;
+    font-weight: 600;
+    color: rgb(60, 20, 220);
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.aviso-text h2 {
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 6px;
+    margin-bottom: 25px;
+}
+
+.aviso-text p {
+    font-size: 18px;
+    line-height: 30px;
+    color: rgb(227, 239, 228);
+    margin-bottom: 35px;
+}
+
+
+/* MOVIMIENTO DEL TEXTO */
+
+.aviso-text {
+    transition: 0.5s ease all;
+}
+
+.aviso-text:hover {
+    transform: translateX(10px);
+}
+
+
+/* MEDIA  PARA MENÚ MÓVIL */
+
+@media (max-width: 960px) {
+    #menu-icon {
+        display: block;
+    }
+    .menu {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        background-color: black;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 100%;
+        padding: 40px 60px;
+        transition: 0.5 ease all;
+    }
+    .menu a {
+        font-size: 2.2rem;
+    }
+    .menu.open {
+        left: 0;
+    }
+    section {
+        padding: 45px 5%;
+    }
+    header .sticky{
+        padding:  7% 5%;
+    }
+    .aviso{
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+
+
+/* ==========================================
+ESTILOS PARA LA SECCIÓN DE CONTACTO
+   ========================================== */
+.contacto-seccion {
+    padding: 60px 20px;
+    background-color: #111; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contacto-contenedor {
+    width: 100%;
+    max-width: 600px;
+    background: #1a1a1a; 
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    border-top: 4px solid #B8860B; 
+}
+
+.contacto-contenedor h2 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.contacto-contenedor p {
+    text-align: center;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.input-grupo {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-grupo label {
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.input-grupo input, 
+.input-grupo textarea {
+    padding: 10px;
+    border: 1px solid #444;
+    background-color: #222;
+    color: #fff;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.btn-enviar {
+    width: 100%;
+    padding: 12px;
+    background-color: #B8860B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #996f08;
+}

@@ -4,9 +4,10 @@
     <meta charset="utf-8">
     <title>
         Restaurante: tu sitio para encontrar un Restaurante en Veracruz
+    {% load static %}
     </title>
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="boxicons.min.css">
+    <link rel="stylesheet" href="{% static 'estilos.css' %} ">
+    <link rel="stylesheet" href="{% static 'boxicons.min.css' %}">
 </head>
 <body>
     <!-- BARRA DE NAVEGACIÓN -->
@@ -163,6 +164,6 @@
     </section>
 
     <!-- ARCHIVO DE JAVASCRIPT (Siempre va justo antes de cerrar el body) -->
-    <script src="js/script.js"></script>
+    <script src="{% 'js/script.js' %}"></script>
 </body>
 </html>
