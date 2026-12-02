@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <title>
+        Restaurante: tu sitio para encontrar un Restaurante en Veracruz
+    </title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+</head>
+<body>
+    <!-- BARRA DE NAVEGACIÓN -->
+    <header>
+        <nav>
+            <a href="#" class="logo">
+                <img
+                    src="img/logo.png"
+                    alt="Logo Restaurante Taco Madre"
+                >
+            </a>
+            <div class="menu">
+                <a href="#home">INICIO</a>
+                <a href="#mesas">MESAS</a>
+                <a href="#menu">MENU</a>
+                <a href="#horarios">HORARIOS</a>
+                <a href="#reservaciones">RERSERVACION</a>
+                <a href="#galeria">GALERIA</a>
+                <a href="#ubicacion">UBICACION</a>
+                <a href="#contacto" class="contacto">
+                    SOBRE NOSOTROS
+                </a>
+            </div>
+            <div class="menu2">
+                <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+                <a href="#"><i class='bx bxl-facebook-square'></i></a>
+                <div class="bx bx-menu" id="menu-icon"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Taco 'Madre</h1>
+            <h5>Tu proxima cena</h5>
+            <p>
+                Descubre Taco 'Madre <br>
+                Un restaurante especializado en tacos
+                con sabores únicos y diferentes estilos
+                para disfrutar con familia y amigos.
+            </p>
+            <a href="#" class="btn">
+                INICIO
+            </a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE IMÁGENES Y FILTROS -->
+    <section class="columnas" id="home">
+        <div class="col-content">
+            <!-- PRIMERA IMAGEN -->
+            <div class="col-row">
+                <div class="row-img">
+                    <img
+                        src="img/Nuestros tacos más buscados.jpg"
+                        alt="Nuestros tacos más buscados"
+                    >
+                </div>
+                <h4>
+                    Nuestros tacos más buscados
+                </h4>
+            </div>
+
+            <!-- SEGUNDA IMAGEN -->
+            <div class="col-row">
+                <div class="row-img">
+                    <img
+                        src="img/tacos.jpg"
+                        alt="Tacos favoritos"
+                    >
+                </div>
+                <h4>
+                    Los favoritos de nuestros clientes
+                </h4>
+            </div>
+
+            <!-- TERCERA IMAGEN -->
+            <div class="col-row">
+                <div class="row-img">
+                    <img
+                        src="img/Promociones.jpg"
+                        alt="Promociones"
+                    >
+                </div>
+                <h4>
+                    Promociones
+                </h4>
+            </div>
+
+            <!-- CUARTA IMAGEN -->
+            <div class="col-row">
+                <div class="row-img">
+                    <img
+                        src="img/tacos.png.jpg"
+                        alt="Especialidad de la casa"
+                    >
+                </div>
+                <h4>
+                    Especialidad de la casa
+                </h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DEL TAQUERO -->
+    <section class="aviso">
+        <div class="aviso-img">
+            <img
+                src="img/pepe.jpg"
+                alt="El Taquero"
+            >
+        </div>
+
+        <div class="aviso-text">
+            <h5>EL SABOR DE TACO 'MADRE</h5>
+            <h2>Conoce nuestros tacos</h2>
+            <p>
+                Disfruta nuestros tacos preparados
+                con ingredientes frescos y diferentes
+                sabores para todos los gustos.
+            </p>
+            <a href="#" class="btn">
+                VER MENÚ
+            </a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO -->
+    <section class="contacto-seccion" id="contacto">
+        <div class="contacto-contenedor">
+            <h2>Contáctanos</h2>
+            <p>¿Tienes alguna duda o comentario? ¡Escríbenos!</p>
+            
+            <form id="form-contacto">
+                <div class="input-grupo">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu nombre">
+                </div>
+
+                <div class="input-grupo">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="input-grupo">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ARCHIVO DE JAVASCRIPT (Siempre va justo antes de cerrar el body) -->
+    <script src="js/script.js"></script>
+</body>
+</html>
