@@ -1,8 +1,32 @@
-<h2> Iniciar sesion </h2>
-<form method="post">
-    {% csrf_token %}
-    {{ form.as_p}}
-    <button type="submit">Iniciar sesion</button>
-</form>
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Restaurante AIAR</title>
+    <link rel="stylesheet" href="{% static 'clientes/crud.css' %}">
+</head>
+<body>
+    <nav class="navbar-crud">
+        <a href="{% url 'index' %}" class="navbar-brand">Taco 'Madre | Clientes AIAR</a>
+        <div class="navbar-links">
+            <a href="{% url 'clientes_list' %}">Ver Clientes</a>
+            <a href="{% url 'register' %}">Registrarse</a>
+        </div>
+    </nav>
 
-<a href="{% url 'clientes_list' %}">Ir al inicio</a>
+    <div class="container container-sm">
+        <h2>Iniciar sesión</h2>
+        <form method="post" class="django-form">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" class="btn btn-primary">Iniciar sesión</button>
+        </form>
+        <div class="form-links">
+            <a href="{% url 'register' %}">¿No tienes cuenta? Regístrate</a>
+            <a href="{% url 'clientes_list' %}">Ir al listado</a>
+        </div>
+    </div>
+</body>
+</html>

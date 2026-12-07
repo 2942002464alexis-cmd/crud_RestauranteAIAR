@@ -1,20 +1,31 @@
-<h2>Registro de usuarios</h2>
-<form method="post">
-    {% csrf_token %} 
-    {{ form.as_p }}
-    <button type="submit">Registrarse</button>
-</form>
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Restaurante AIAR</title>
+    <link rel="stylesheet" href="{% static 'clientes/crud.css' %}">
+</head>
+<body>
+    <nav class="navbar-crud">
+        <a href="{% url 'index' %}" class="navbar-brand">Taco 'Madre | Clientes AIAR</a>
+        <div class="navbar-links">
+            <a href="{% url 'clientes_list' %}">Ver Clientes</a>
+            <a href="{% url 'login' %}">Iniciar sesión</a>
+        </div>
+    </nav>
 
-{% if form.errors %}
-    <ul>
-        {% for field in form %}
-            {% for error in field.errors %}
-                <li>{{ error }}</li>
-            {% endfor %}
-        {% endfor %}
-        
-        {% for error in form.non_field_errors %}
-            <li>{{ error }}</li>
-        {% endfor %} <!-- Agregado el endfor faltante aquí -->
-    </ul>
-{% endif %}
+    <div class="container container-sm">
+        <h2>Registro de usuarios</h2>
+        <form method="post" class="django-form">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit" class="btn btn-primary">Registrarse</button>
+        </form>
+        <div class="form-links">
+            <a href="{% url 'login' %}">¿Ya tienes cuenta? Inicia sesión</a>
+        </div>
+    </div>
+</body>
+</html>

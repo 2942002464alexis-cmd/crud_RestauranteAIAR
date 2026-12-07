@@ -1,18 +1,28 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Clientes AIAR</title>
-    </head>
-    <body>
-        <div class="container">
-            <h2>¿Estás seguro de querer eliminar a este cliente?</h2>
-            <form method="POST">
-                {% csrf_token %}
-                <button type="submit">Confirmar</button>
-                <a href="{% url 'clientes_list' %}">Cancelar</a>
-            </form>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Cliente - Restaurante AIAR</title>
+    <link rel="stylesheet" href="{% static 'clientes/crud.css' %}">
+</head>
+<body>
+    <nav class="navbar-crud">
+        <a href="{% url 'index' %}" class="navbar-brand">Taco 'Madre | Clientes AIAR</a>
+        <div class="navbar-links">
+            <a href="{% url 'clientes_list' %}">Lista de Clientes</a>
         </div>
-    </body>
+    </nav>
+
+    <div class="container container-sm">
+        <h2>¿Estás seguro de eliminar a "{{ cliente }}"?</h2>
+        <p>Esta acción no se puede deshacer.</p>
+        <form method="post" class="footer-actions">
+            {% csrf_token %}
+            <button type="submit" class="btn btn-danger">Confirmar eliminación</button>
+            <a href="{% url 'clientes_list' %}" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</body>
 </html>
